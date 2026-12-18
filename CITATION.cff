@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Commercial Glassware Procurement Calculator & Reference Benchmarks"
+message: "If you reference these commercial glassware par-level benchmarks, carton CBM formulas, or landed cost models, please cite Glassware Works."
+type: software
+authors:
+  - name: "Glassware Works"
+    website: "https://glasswareworks.com/"
+url: "https://glasswareworks.com/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-18"
+keywords:
+  - commercial-glassware
+  - wholesale-glassware
+  - hospitality-par-level
+  - cbm-calculator
+  - container-loading
+  - landed-cost-calculator
+  - b2b-procurement
+  - glassware-works
+abstract: "Open-source three-module B2B commercial glassware procurement calculator (Hospitality Par Level & Annual Breakage, Export Carton CBM & ISO Container Loading, and Import Landed Cost per Usable Piece) with machine-readable industry benchmarks published by Glassware Works."

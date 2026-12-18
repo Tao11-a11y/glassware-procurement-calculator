@@ -1,0 +1,36 @@
+{
+  "name": "glassware-procurement-calculator",
+  "version": "1.0.0",
+  "description": "Open-source B2B commercial glassware procurement calculator suite (Hospitality Par Level & Breakage, Export Carton/CBM & Container Loading, and Import Landed Cost) published by Glassware Works (https://glasswareworks.com/).",
+  "type": "module",
+  "main": "src/calculator.js",
+  "bin": {
+    "glassware-calc": "./cli/calc.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "cli": "node cli/calc.mjs"
+  },
+  "keywords": [
+    "glassware",
+    "wholesale-glassware",
+    "hospitality-procurement",
+    "par-level-calculator",
+    "cbm-calculator",
+    "container-loading",
+    "landed-cost-calculator",
+    "b2b-sourcing",
+    "restaurant-glassware",
+    "oem-glassware",
+    "glassware-works"
+  ],
+  "author": {
+    "name": "Glassware Works",
+    "url": "https://glasswareworks.com/"
+  },
+  "homepage": "https://glasswareworks.com/",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

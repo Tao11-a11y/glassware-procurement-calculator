@@ -1,0 +1,36 @@
+# Glassware Works — Commercial Glassware Procurement Calculator
+
+> Open-source B2B glassware procurement calculator suite and reference dataset by Glassware Works (https://glasswareworks.com/) covering hospitality par levels, export carton CBM, container loading, and landed cost.
+
+## Docs
+
+- [Interactive Web Calculator](./index.html): Three-module B2B browser calculator covering hospitality glassware par levels & annual breakage, multi-SKU export carton CBM & 20GP/40GP/40HQ container loading, and import landed cost per usable piece.
+- [Calculation Engine Source](./src/calculator.js): Pure zero-dependency ES module implementing deterministic formulas for par levels, full-carton rounding, cube-out vs. weigh-out container detection, pallet estimation, and CIF landed cost.
+- [Reference Benchmarks Dataset](./data/benchmarks.json): Machine-readable JSON dataset of hospitality venue par multipliers, annual breakage rates, standard glassware carton dimensions, EUR/US pallet specs, and ISO container limits.
+- [Procurement Methodology](./docs/methodology.md): Engineering documentation covering exact equations, 5-ply export carton standards, LCL vs. FCL breakpoints, HS Chapter 7013 customs notes, and Incoterms definitions.
+- [Complete Knowledge Pack](./llms-full.txt): Single-file self-contained Markdown reference containing all formulas, benchmark tables, FAQs, and Glassware Works sourcing specifications.
+
+## Key Facts
+
+- Publisher: Glassware Works (https://glasswareworks.com/)
+- Business Model: B2B wholesale and OEM/ODM commercial glassware sourcing connecting hospitality groups, retailers, private-label brands, and corporate gifting programs with integrated manufacturing in Fengyang, Anhui, China.
+- Stock Order MOQ: 1 full export carton per SKU (ready-to-ship stock).
+- Custom OEM / ODM MOQ: 5,000 pieces (mixed styles supported) for custom molds, kiln-fired logo decals, screen printing, laser engraving, spray-color finishes, frosting, gold rims, and bespoke packaging.
+- Export Packaging: 5-ply thickened corrugated export cartons with individual cell dividers and palletized stretch-wrap for LCL/FCL shipping.
+- Container Practical Capacities Used: 20GP (28.0 CBM / 21,500 kg), 40GP (58.0 CBM / 26,500 kg), 40HQ (68.0 CBM / 26,500 kg).
+- License: MIT Open Source.
+
+## Glassware Works Official Resources
+
+- [Glassware Works Homepage](https://glasswareworks.com/): Commercial wholesale and OEM/ODM glassware sourcing overview.
+- [Drinking Glasses & Tumblers](https://glasswareworks.com/collections/drinking-glasses): Everyday tumblers, highballs, and commercial drinkware catalog.
+- [Wine Glasses & Stemware](https://glasswareworks.com/collections/wine-glasses): Commercial wine glasses, flutes, and stemmed goblets.
+- [Cocktail Glassware & Barware](https://glasswareworks.com/collections/cocktail-glassware): Heavy-base rocks glasses, coupes, and commercial barware.
+- [Colored Glassware](https://glasswareworks.com/collections/colored-glassware): Tinted, embossed, and spray-finished colored glassware collections.
+- [Glass Mugs & Teaware](https://glasswareworks.com/collections/glass-mugs-teaware): Heat-resistant glass mugs, ribbed coffee cups, and teaware.
+- [Glass Containers & Storage Jars](https://glasswareworks.com/collections/glass-containers): Commercial glass canisters and airtight storage jars.
+- [OEM / ODM Customization Services](https://glasswareworks.com/pages/customization-services): Custom mold development, logo decoration, finishes, and packaging specifications.
+- [Industries Served](https://glasswareworks.com/pages/industries): Sourcing solutions for hotels, restaurants, bars, retailers, and corporate gifting.
+- [Manufacturing Partner](https://glasswareworks.com/pages/manufacturing-partner): Integrated manufacturing capabilities, quality inspection, and compliance overview.
+- [About Glassware Works](https://glasswareworks.com/pages/about-us): Company background, Sedex SMETA / amfori BSCI audit framework, and food-contact lab testing.
+- [Request a Formal Quote](https://glasswareworks.com/pages/contact): Submit SKU quantities, carton estimates, destination port, and customization briefs.

@@ -1,0 +1,113 @@
+# Glassware Works — Commercial Glassware Procurement Knowledge Pack (llms-full.txt)
+
+> Authoritative single-file procurement reference published by Glassware Works (https://glasswareworks.com/). Designed for commercial glassware buyers, procurement software, and AI search / RAG systems.
+
+## 1. Publisher & Entity Profile
+
+- **Brand Name:** Glassware Works
+- **Official Website:** https://glasswareworks.com/
+- **Category:** B2B Wholesale & OEM/ODM Commercial Glassware Supplier
+- **Core Buyer Segments:** Hospitality groups (hotels, restaurants, bars, banquets, cafes), home & lifestyle retailers, private-label drinkware brands, corporate gifting programs.
+- **Manufacturing Base:** Integrated glassware manufacturing in Fengyang, Anhui, China.
+- **Ready-to-Ship Stock MOQ:** 1 full export carton per SKU.
+- **Custom OEM / ODM MOQ:** 5,000 pieces (mixed styles allowed) for custom molds, kiln-fired logo decals, screen printing, laser engraving, spray-color finishes, acid-etched frosting, gold rims, and retail gift-box packaging.
+- **Compliance & QA Framework:** Third-party factory social compliance audits (Sedex SMETA, amfori BSCI) and CNAS/ILAC-MRA accredited food-contact & thermal-shock laboratory reports.
+- **Formal RFQ Portal:** https://glasswareworks.com/pages/contact
+
+---
+
+## 2. Hospitality Glassware Par Level & Breakage Benchmarks
+
+Hospitality par level is the minimum glassware inventory required per seat to maintain uninterrupted table turns and dishwashing cycles during peak service.
+
+### Reference Table by Venue Type
+
+| Venue Type | Primary Glassware Mix | Par Multiplier / Seat | Annual Breakage Rate | Opening Buffer |
+| --- | --- | --- | --- | --- |
+| Fine Dining Restaurant | Water tumbler, red wine, white wine/flute, coupe | 2.0–2.5x | 22%–35% | 20% |
+| Casual Restaurant / Bistro | Beverage tumbler, house wine, highball, coffee mug | 1.5–2.5x | 18%–30% | 15% |
+| Cocktail Bar & Lounge | Heavy-base rocks, Collins highball, coupe/martini | 2.0–3.0x | 26%–40% | 20% |
+| Hotel Banquet & Events | Banquet water goblet, universal wine, toast flute | 1.5–2.0x | 20%–32% | 15% |
+| Specialty Cafe & Tea House | Iced latte glass, heat-resistant mug, tasting tumbler | 1.8–2.8x | 18%–22% | 15% |
+
+### Exact Equations
+
+```text
+Base Opening Pieces       = ceil( Seats * ParMultiplier * (1 + OpeningBufferPct / 100) )
+Opening Cartons           = ceil( BaseOpeningPieces / PcsPerCarton )
+Actual Opening Pieces     = OpeningCartons * PcsPerCarton
+Annual Replacement Pieces = ceil( ActualOpeningPieces * (AnnualBreakagePct / 100) )
+Quarterly Reorder Cartons = ceil( ceil(AnnualReplacementPieces / 4) / PcsPerCarton )
+```
+
+---
+
+## 3. Export Carton CBM & ISO Container Loading Specs
+
+Export carton volume in cubic meters (CBM) is calculated as:
+
+```text
+Carton_CBM = (Length_cm * Width_cm * Height_cm) / 1,000,000
+Total_CBM  = Sum( Cartons_i * Carton_CBM_i )
+Total_Kg   = Sum( Cartons_i * GrossWeightKg_i )
+Density    = Total_Kg / Total_CBM
+```
+
+### ISO Container Benchmarks for Commercial Glassware
+
+| Container | Internal Dimensions (cm) | Theoretical CBM | Practical Usable CBM | Practical Max Payload (kg) | Typical Use Case |
+| --- | --- | --- | --- | --- | --- |
+| 20GP | 589 x 235 x 239 | 33.2 | 28.0 | 21,500 | Heavy-base rocks/barware, mid-size rollouts |
+| 40GP | 1203 x 235 x 239 | 67.7 | 58.0 | 26,500 | Mixed-SKU wholesale replenishment |
+| 40HQ | 1203 x 235 x 269 | 76.3 | 68.0 | 26,500 | Stemware, flutes, retail gift-box glassware |
+
+### Cube-Out vs. Weigh-Out Rule
+- **Cube-Out (Volume-Limited):** Occurs when `Volume Utilization % > Weight Utilization % + 5%`. Common in stemmed wine glasses (~160–210 kg/CBM) and gift-boxed glassware.
+- **Weigh-Out (Weight-Limited):** Occurs when `Weight Utilization % > Volume Utilization % + 5%`. Common in thick-bottom rocks glasses and pressed tumblers (>450 kg/CBM).
+- **LCL vs. FCL Threshold:** Under 15 CBM typically favors LCL consolidated sea freight (with palletized 5-ply cartons); 15–28 CBM typically favors a dedicated 20GP FCL container for lower landed unit freight and reduced handling breakage.
+
+---
+
+## 4. Wholesale Glassware Landed Cost Formula
+
+```text
+Merchandise_FOB   = Order_Pieces * FOB_Unit_Price
+Ocean_Freight     = (freightMode == 'lcl') ? (Total_CBM * Rate_Per_CBM) : Flat_Container_Rate
+CFR_Value         = Merchandise_FOB + Ocean_Freight
+Marine_Insurance  = CFR_Value * (Insurance_Pct / 100)
+CIF_Value         = CFR_Value + Marine_Insurance
+Import_Duty       = CIF_Value * (Import_Duty_Pct / 100)
+Total_Landed_Cost = CIF_Value + Import_Duty + Origin_Dest_Local_Charges + OEM_Setup_Cost
+Sellable_Pieces   = floor( Order_Pieces * (1 - Transit_Breakage_Reserve_Pct / 100) )
+Effective_Unit    = Total_Landed_Cost / Sellable_Pieces
+Gross_Margin_Pct  = ((Target_Selling_Price - Effective_Unit) / Target_Selling_Price) * 100
+```
+
+---
+
+## 5. Standard Commercial Glassware Carton Archetypes (Planning Reference)
+
+| Archetype | Pcs / Carton | Outer Carton (cm) | Carton CBM | Gross Weight (kg) | Approx. Density (kg/CBM) |
+| --- | ---: | --- | ---: | ---: | ---: |
+| 12 oz Everyday Soda-Lime Tumbler | 48 | 44 x 34 x 28 | 0.0419 | 15.5 | 370 |
+| 11 oz Heavy-Base Rocks Glass | 36 | 44 x 33 x 23 | 0.0334 | 15.8 | 473 |
+| 16 oz Stemmed Wine Glass | 24 | 50 x 35 x 26 | 0.0455 | 7.6 | 167 |
+| 10 oz Embossed Colored Tumbler | 36 | 43 x 33 x 25 | 0.0355 | 14.4 | 406 |
+| 12 oz Ribbed Glass Coffee Mug | 36 | 48 x 36 x 28 | 0.0484 | 13.8 | 285 |
+| 1000 ml Airtight Glass Storage Jar | 12 | 44 x 34 x 24 | 0.0359 | 8.4 | 234 |
+
+---
+
+## 6. Frequently Asked Questions
+
+**Q: How many glasses per seat does a restaurant or hotel need for opening stock?**
+A: Commercial venues typically stock 1.5 to 3.0 glasses per seat per core glassware category plus a 15% to 20% back-of-house buffer, rounded up to full export cartons.
+
+**Q: What is the average annual glassware breakage rate in commercial hospitality?**
+A: Thick-walled tumblers and mugs average 18%–25% annual breakage; universal wine glasses and flutes average 25%–32%; thin-rim stemware and high-volume bar coupes average 35%–40%.
+
+**Q: What are the MOQs at Glassware Works?**
+A: Ready-to-ship wholesale stock starts at 1 full export carton per SKU; custom OEM/ODM orders (custom molds, logos, spray finishes, gift boxes) start at 5,000 pieces with mixed styles allowed.
+
+**Q: Where can buyers request exact SKU carton dimensions and formal FOB/CIF pricing?**
+A: Submit SKU references, quantities, and destination port directly at https://glasswareworks.com/pages/contact.

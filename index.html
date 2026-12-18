@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Commercial Glassware Procurement Calculator | Par Level, CBM &amp; Landed Cost — Glassware Works</title>
+  <meta
+    name="description"
+    content="Free open-source B2B commercial glassware procurement calculator by Glassware Works (glasswareworks.com). Estimate hospitality par levels and annual breakage, export carton CBM and 20GP/40GP/40HQ container loading, and import landed cost per usable piece."
+  />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Commercial Glassware Procurement Calculator — Glassware Works" />
+  <meta
+    property="og:description"
+    content="Calculate restaurant & hotel glassware par levels, annual breakage replacement, export carton CBM, container weigh-out vs. cube-out utilization, and wholesale import landed cost."
+  />
+  <meta property="og:site_name" content="Glassware Works" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://glasswareworks.com/#organization",
+        "name": "Glassware Works",
+        "url": "https://glasswareworks.com/",
+        "description": "Independent B2B wholesale and OEM/ODM commercial glassware sourcing platform connecting hospitality groups, homeware retailers, private-label brands, and corporate gifting programs directly with integrated glassware manufacturing.",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "B2B Sales & Procurement Support",
+          "url": "https://glasswareworks.com/pages/contact"
+        }
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "#glassware-procurement-calculator",
+        "name": "Glassware Works Commercial Procurement Calculator Suite",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@id": "https://glasswareworks.com/#organization"
+        },
+        "creator": {
+          "@id": "https://glasswareworks.com/#organization"
+        },
+        "description": "Open-source three-module B2B glassware procurement calculator covering hospitality glassware par levels and breakage replacement, export carton CBM and ISO container (20GP, 40GP, 40HQ) loading with weigh-out vs. cube-out detection, and wholesale import landed cost per usable piece.",
+        "featureList": [
+          "Hospitality Glassware Par Level and Annual Breakage Replacement Calculator with Full-Carton Rounding",
+          "Multi-SKU Export Carton CBM, Gross Weight, Pallet, and 20GP/40GP/40HQ Container Utilization Calculator",
+          "Weigh-Out vs. Cube-Out Limiting Factor Detection for Soda-Lime Barware and Stemware",
+          "Wholesale Glassware Import Landed Cost Calculator with LCL/FCL Freight, CIF Insurance, Duty, OEM Tooling, and Transit Breakage Reserve",
+          "Copyable B2B RFQ Specification Brief and CSV Export"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How many glasses per seat does a restaurant or hotel need for opening stock?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Commercial hospitality venues typically stock 1.5 to 3.0 glasses per seat for each primary drinkware or stemware category, plus a 15% to 20% back-of-house buffer for dishwashing cycles and peak-hour turns. Fine dining restaurants average 2.0 water tumblers and 2.5 red wine glasses per seat, while high-turn cocktail bars often require 3.0 rocks glasses and 2.5 highballs per seat."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the average annual glassware breakage rate in commercial hospitality?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Annual commercial glassware breakage rates generally range from 18% to 25% for thick-walled soda-lime tumblers and coffee mugs, 25% to 32% for all-purpose wine glasses and banquet flutes, and 35% to 40% for thin-rim crystal stemware and high-volume bar coupes. Buyers typically schedule quarterly replenishment orders equal to 25% of projected annual breakage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do you calculate carton CBM and container loading for wholesale glassware?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Carton CBM equals (Length cm x Width cm x Height cm) divided by 1,000,000. Multiply single-carton CBM by total cartons to obtain shipment volume. Practical usable container volumes are approximately 28 CBM for a 20GP (21,500 kg payload), 58 CBM for a 40GP (26,500 kg payload), and 68 CBM for a 40HQ (26,500 kg payload). Always compare volume utilization against payload weight utilization because heavy-base rocks glasses often weigh out before filling the container volume, while stemmed wine glasses typically cube out first."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should a glassware importer choose LCL vs. FCL sea freight?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Wholesale glassware shipments under 15 CBM generally ship more economically via LCL (Less than Container Load) consolidated sea freight, although buyers should budget for palletized export packaging to minimize transit handling. Once an order reaches 15 to 28 CBM, booking a dedicated 20GP FCL container usually lowers freight cost per piece and significantly reduces transit breakage risk."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why should glassware landed cost include a transit breakage reserve?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Dividing total landed cost by total shipped pieces understates true inventory cost if any glass breaks during international transit or warehouse receiving. Applying a 1% to 2% transit breakage reserve divides total landed cost by expected sellable pieces (Order Pieces x (1 - Breakage Rate)), giving buyers the accurate effective landed cost per usable piece for margin planning."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the minimum order quantities (MOQs) for wholesale stock vs. custom OEM glassware at Glassware Works?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At Glassware Works (glasswareworks.com), ready-to-ship wholesale stock orders start from 1 full export carton per SKU, making replenishment accessible for independent restaurants and boutique retailers. Custom OEM/ODM programs—including custom molds, kiln-fired logo decals, spray-color finishes, frosting, gold rims, or bespoke gift packaging—start at 5,000 pieces, with mixed styles supported."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://glasswareworks.com/" target="_blank" rel="noopener">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="24" height="24" rx="5" stroke="currentColor" stroke-width="1.6" />
+          <path d="M9.5 7.5H18.5L17.4 16.2C17.15 18.2 15.7 19.6 14 19.6C12.3 19.6 10.85 18.2 10.6 16.2L9.5 7.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+          <path d="M10.2 13.5H17.8" stroke="#1F7A6E" stroke-width="1.5" />
+          <path d="M11 21.5H17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Glassware Works</span>
+          <span class="brand-sub">Open Procurement Toolkit</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary links">
+        <a href="#workbench">Calculator</a>
+        <a href="#benchmarks">Benchmarks</a>
+        <a href="#formulas">Formulas</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="https://glasswareworks.com/pages/contact" target="_blank" rel="noopener">Request a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="masthead">
+      <div class="container masthead-grid">
+        <div class="masthead-copy">
+          <h1>Commercial Glassware Procurement Calculator</h1>
+          <p class="lead">
+            Size opening stock and annual breakage for hospitality venues, verify export carton CBM and ISO container weigh-out limits, and model true import landed cost per usable piece. Published open-source by
+            <a href="https://glasswareworks.com/" target="_blank" rel="noopener">Glassware Works</a>
+            for commercial buyers, hotel procurement teams, and wholesale distributors.
+          </p>
+        </div>
+        <aside class="masthead-meta" aria-label="Reference policy highlights">
+          <dl class="meta-grid">
+            <div>
+              <dt>Stock Order MOQ</dt>
+              <dd>1 full carton / SKU</dd>
+            </div>
+            <div>
+              <dt>Custom OEM / ODM</dt>
+              <dd>5,000 pcs (mixed styles)</dd>
+            </div>
+            <div>
+              <dt>Export Packing</dt>
+              <dd>5-ply divider cartons</dd>
+            </div>
+            <div>
+              <dt>License &amp; Engine</dt>
+              <dd>MIT Open Source</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="workbench" class="workbench-section">
+      <div class="container">
+        <div class="module-tabs" role="tablist" aria-label="Calculator modules">
+          <button
+            class="tab-btn is-active"
+            role="tab"
+            id="tab-par"
+            aria-selected="true"
+            aria-controls="panel-par"
+            data-module="par"
+            type="button"
+          >
+            <span class="tab-title">Hospitality Par Level &amp; Breakage</span>
+            <span class="tab-desc">Opening cartons &amp; annual replenishment by venue seats</span>
+          </button>
+          <button
+            class="tab-btn"
+            role="tab"
+            id="tab-cbm"
+            aria-selected="false"
+            aria-controls="panel-cbm"
+            data-module="cbm"
+            type="button"
+          >
+            <span class="tab-title">Carton, CBM &amp; Container Loading</span>
+            <span class="tab-desc">Multi-SKU 20GP / 40GP / 40HQ volume vs. payload check</span>
+          </button>
+          <button
+            class="tab-btn"
+            role="tab"
+            id="tab-landed"
+            aria-selected="false"
+            aria-controls="panel-landed"
+            data-module="landed"
+            type="button"
+          >
+            <span class="tab-title">Import Landed Cost &amp; Margin</span>
+            <span class="tab-desc">FOB, freight, CIF duty, OEM setup &amp; breakage reserve</span>
+          </button>
+        </div>
+
+        <div class="workbench-layout">
+          <!-- LEFT: Interactive Module Panels -->
+          <div class="workbench-inputs">
+            <!-- MODULE 1: PAR LEVEL -->
+            <div class="module-panel is-active" id="panel-par" role="tabpanel" aria-labelledby="tab-par">
+              <div class="panel-header">
+                <div>
+                  <h2>Hospitality Glassware Par Level &amp; Breakage Planner</h2>
+                  <p>Select a venue profile or edit individual glass categories to compute full-carton opening quantities and quarterly replacement schedules.</p>
+                </div>
+              </div>
+
+              <div class="controls-grid three-col">
+                <label class="field">
+                  <span>Venue profile preset</span>
+                  <select id="par-venue-select"></select>
+                </label>
+                <label class="field">
+                  <span>Venue seats / covers</span>
+                  <input id="par-seats" type="number" min="1" max="10000" step="1" value="80" />
+                </label>
+                <label class="field">
+                  <span>Back-of-house buffer (%)</span>
+                  <input id="par-buffer" type="number" min="0" max="100" step="1" value="20" />
+                </label>
+              </div>
+              <p class="preset-note" id="par-preset-note"></p>
+
+              <div class="table-wrap">
+                <table class="data-table" id="par-table">
+                  <thead>
+                    <tr>
+                      <th>Glassware Category / SKU</th>
+                      <th class="num">Par / Seat</th>
+                      <th class="num">Annual Breakage %</th>
+                      <th class="num">Pcs / Ctn</th>
+                      <th class="num">Opening Pcs (Ctns)</th>
+                      <th class="num">Annual Repl.</th>
+                      <th class="action-col"><span class="sr-only">Remove</span></th>
+                    </tr>
+                  </thead>
+                  <tbody id="par-tbody"></tbody>
+                </table>
+              </div>
+
+              <div class="panel-footer-actions">
+                <button type="button" class="btn btn-secondary" id="par-add-row">Add glassware line</button>
+                <button type="button" class="btn btn-primary" id="par-send-cbm">Send schedule to Carton &amp; CBM Planner</button>
+              </div>
+            </div>
+
+            <!-- MODULE 2: CARTON & CBM -->
+            <div class="module-panel" id="panel-cbm" role="tabpanel" aria-labelledby="tab-cbm" hidden>
+              <div class="panel-header">
+                <div>
+                  <h2>Export Carton, CBM &amp; Container Loading Planner</h2>
+                  <p>Combine multiple glassware SKUs to verify total cubic meters, gross weight, pallet count, and whether your shipment cubes out or weighs out first.</p>
+                </div>
+              </div>
+
+              <div class="controls-grid three-col">
+                <label class="field">
+                  <span>Target container</span>
+                  <select id="cbm-container">
+                    <option value="20GP">20' Standard (20GP — 28 CBM / 21.5 t)</option>
+                    <option value="40GP">40' Standard (40GP — 58 CBM / 26.5 t)</option>
+                    <option value="40HQ" selected>40' High Cube (40HQ — 68 CBM / 26.5 t)</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Pallet standard</span>
+                  <select id="cbm-pallet">
+                    <option value="eur" selected>EUR / EPAL (120 x 80 cm)</option>
+                    <option value="us">US / GMA (120 x 100 cm)</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Quick-add standard SKU spec</span>
+                  <div class="inline-select-action">
+                    <select id="cbm-archetype-select"></select>
+                    <button type="button" class="btn btn-secondary btn-compact" id="cbm-add-archetype">Add</button>
+                  </div>
+                </label>
+              </div>
+
+              <div class="table-wrap">
+                <table class="data-table" id="cbm-table">
+                  <thead>
+                    <tr>
+                      <th>SKU / Carton Spec</th>
+                      <th class="num">Cartons</th>
+                      <th class="num">Pcs / Ctn</th>
+                      <th class="num">L (cm)</th>
+                      <th class="num">W (cm)</th>
+                      <th class="num">H (cm)</th>
+                      <th class="num">Gross kg / Ctn</th>
+                      <th class="num">Line CBM</th>
+                      <th class="action-col"><span class="sr-only">Remove</span></th>
+                    </tr>
+                  </thead>
+                  <tbody id="cbm-tbody"></tbody>
+                </table>
+              </div>
+
+              <div class="panel-footer-actions">
+                <button type="button" class="btn btn-secondary" id="cbm-add-blank">Add custom SKU line</button>
+                <button type="button" class="btn btn-primary" id="cbm-send-landed">Send pieces &amp; CBM to Landed Cost</button>
+              </div>
+            </div>
+
+            <!-- MODULE 3: LANDED COST -->
+            <div class="module-panel" id="panel-landed" role="tabpanel" aria-labelledby="tab-landed" hidden>
+              <div class="panel-header">
+                <div>
+                  <h2>Wholesale Glassware Landed Cost &amp; Margin Estimator</h2>
+                  <p>Calculate true door-to-door cost per sellable glass after ocean freight, marine insurance, import duties, local clearance, OEM setup fees, and transit breakage reserve.</p>
+                </div>
+              </div>
+
+              <div class="controls-grid three-col">
+                <label class="field">
+                  <span>Order quantity (pieces)</span>
+                  <input id="landed-pieces" type="number" min="1" step="12" value="5000" />
+                </label>
+                <label class="field">
+                  <span>FOB unit price (USD)</span>
+                  <input id="landed-fob" type="number" min="0" step="0.05" value="1.35" />
+                </label>
+                <label class="field">
+                  <span>Total shipment volume (CBM)</span>
+                  <input id="landed-cbm" type="number" min="0" step="0.1" value="12.5" />
+                </label>
+
+                <label class="field">
+                  <span>Ocean freight billing</span>
+                  <select id="landed-freight-mode">
+                    <option value="lcl" selected>LCL — Rate per CBM (USD/CBM)</option>
+                    <option value="fcl">FCL — Flat Container Rate (USD)</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span id="landed-freight-label">Ocean freight rate (USD / CBM)</span>
+                  <input id="landed-freight-rate" type="number" min="0" step="5" value="115" />
+                </label>
+                <label class="field">
+                  <span>Port, customs &amp; drayage (USD)</span>
+                  <input id="landed-local" type="number" min="0" step="25" value="650" />
+                </label>
+
+                <label class="field">
+                  <span>Import duty rate (%)</span>
+                  <input id="landed-duty" type="number" min="0" max="100" step="0.5" value="12" />
+                </label>
+                <label class="field">
+                  <span>Marine insurance (% of CFR)</span>
+                  <input id="landed-insurance" type="number" min="0" max="10" step="0.1" value="0.5" />
+                </label>
+                <label class="field">
+                  <span>OEM setup / decal / mold fee (USD)</span>
+                  <input id="landed-setup" type="number" min="0" step="50" value="350" />
+                </label>
+
+                <label class="field">
+                  <span>Transit breakage reserve (%)</span>
+                  <input id="landed-breakage" type="number" min="0" max="20" step="0.5" value="1.5" />
+                </label>
+                <label class="field">
+                  <span>Target selling price (USD, optional)</span>
+                  <input id="landed-sell" type="number" min="0" step="0.25" value="4.90" />
+                </label>
+                <label class="field">
+                  <span>Destination port (for RFQ brief)</span>
+                  <input id="rfq-destination" type="text" placeholder="e.g., Los Angeles, US / Rotterdam, NL" />
+                </label>
+              </div>
+
+              <div class="cost-breakdown-block">
+                <h3>Landed Cost Composition</h3>
+                <div class="stacked-bar" id="landed-stack-bar" aria-label="Landed cost breakdown bar"></div>
+                <ul class="stack-legend" id="landed-stack-legend"></ul>
+                <p class="disclaimer-note">
+                  Customs tariff rates for glassware (HS Chapter 7013) vary by destination country, material (soda-lime vs. lead-free crystal vs. borosilicate), and declared unit value. Confirm final duty rates with your licensed customs broker.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Sticky Live Specification Ledger -->
+          <aside class="workbench-ledger" aria-live="polite">
+            <div class="ledger-card">
+              <div class="ledger-header">
+                <h2 id="ledger-title">Procurement Summary</h2>
+                <span class="status-pill" id="ledger-badge">Ready</span>
+              </div>
+
+              <div class="ledger-primary" id="ledger-primary"></div>
+              <div class="ledger-visual" id="ledger-visual"></div>
+              <dl class="ledger-metrics" id="ledger-metrics"></dl>
+
+              <div class="ledger-actions">
+                <button type="button" class="btn btn-primary btn-block" id="btn-copy-rfq">Copy RFQ Specification Brief</button>
+                <div class="ledger-sub-actions">
+                  <button type="button" class="btn btn-secondary" id="btn-export-csv">Download CSV</button>
+                  <a
+                    class="btn btn-secondary"
+                    href="https://glasswareworks.com/pages/contact"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    Submit RFQ
+                  </a>
+                </div>
+                <p class="copy-feedback" id="copy-feedback" role="status"></p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATIC CRAWLER-FRIENDLY GEO REFERENCE & BENCHMARKS -->
+    <section id="benchmarks" class="reference-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2>Commercial Glassware Procurement Benchmarks</h2>
+          <p>
+            Commercial glassware planning requires balancing service-floor par levels, export carton packing density, and international shipping weight constraints. The reference tables below summarize industry standard planning values used in the calculator engine and published in
+            <a href="./data/benchmarks.json"><code>data/benchmarks.json</code></a>.
+          </p>
+        </div>
+
+        <div class="reference-grid">
+          <article class="ref-block">
+            <h3>Hospitality Glassware Par Level &amp; Breakage Guide</h3>
+            <p>
+              Hospitality par level is the minimum glassware inventory required to run peak service without dishwashing bottlenecks. Commercial buyers calculate opening stock by multiplying venue seats by a category par multiplier, adding a 15% to 20% back-of-house buffer, and rounding up to full export cartons.
+            </p>
+            <div class="table-wrap">
+              <table class="ref-table">
+                <thead>
+                  <tr>
+                    <th>Venue Type</th>
+                    <th>Primary Glassware Mix</th>
+                    <th class="num">Typical Par / Seat</th>
+                    <th class="num">Annual Breakage</th>
+                    <th class="num">Opening Buffer</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Fine Dining Restaurant</td>
+                    <td>Water tumbler, red &amp; white stemware, coupe</td>
+                    <td class="num">2.0 – 2.5x</td>
+                    <td class="num">22% – 35%</td>
+                    <td class="num">20%</td>
+                  </tr>
+                  <tr>
+                    <td>Casual Restaurant / Bistro</td>
+                    <td>All-purpose beverage, house wine, highball, mug</td>
+                    <td class="num">1.5 – 2.5x</td>
+                    <td class="num">18% – 30%</td>
+                    <td class="num">15%</td>
+                  </tr>
+                  <tr>
+                    <td>Cocktail Bar &amp; Lounge</td>
+                    <td>Heavy-base rocks, Collins highball, martini coupe</td>
+                    <td class="num">2.0 – 3.0x</td>
+                    <td class="num">26% – 40%</td>
+                    <td class="num">20%</td>
+                  </tr>
+                  <tr>
+                    <td>Hotel Banquet &amp; Events</td>
+                    <td>Banquet water goblet, universal wine, toast flute</td>
+                    <td class="num">1.5 – 2.0x</td>
+                    <td class="num">20% – 32%</td>
+                    <td class="num">15%</td>
+                  </tr>
+                  <tr>
+                    <td>Specialty Cafe &amp; Tea House</td>
+                    <td>Iced latte glass, ribbed glass mug, tasting tumbler</td>
+                    <td class="num">1.8 – 2.8x</td>
+                    <td class="num">18% – 22%</td>
+                    <td class="num">15%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="ref-block">
+            <h3>ISO Container Capacities: Cube-Out vs. Weigh-Out</h3>
+            <p>
+              Glassware shipments have highly variable cargo density. Stemmed wine glasses typically average 160 to 210 kg/CBM and reach container volume limits first (cube-out), whereas heavy-base rocks glasses and thick soda-lime tumblers exceed 450 to 700 kg/CBM and can hit container payload limits before filling the floor (weigh-out).
+            </p>
+            <div class="table-wrap">
+              <table class="ref-table">
+                <thead>
+                  <tr>
+                    <th>Container</th>
+                    <th class="num">Theoretical CBM</th>
+                    <th class="num">Practical Usable CBM</th>
+                    <th class="num">Practical Payload</th>
+                    <th>Best-Fit Glassware Profile</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>20' Standard (20GP)</td>
+                    <td class="num">33.2 CBM</td>
+                    <td class="num">28.0 CBM</td>
+                    <td class="num">21,500 kg</td>
+                    <td>Heavy-base barware, thick tumblers, regional rollouts</td>
+                  </tr>
+                  <tr>
+                    <td>40' Standard (40GP)</td>
+                    <td class="num">67.7 CBM</td>
+                    <td class="num">58.0 CBM</td>
+                    <td class="num">26,500 kg</td>
+                    <td>Balanced mixed-category wholesale orders</td>
+                  </tr>
+                  <tr>
+                    <td>40' High Cube (40HQ)</td>
+                    <td class="num">76.3 CBM</td>
+                    <td class="num">68.0 CBM</td>
+                    <td class="num">26,500 kg</td>
+                    <td>Stemware, flutes, retail gift-boxed drinkware</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="formulas" class="formulas-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2>Exact Calculation Methodology</h2>
+          <p>
+            Every result in this tool is computed deterministically by
+            <a href="./src/calculator.js"><code>src/calculator.js</code></a>
+            with unit-tested formulas you can audit, embed in spreadsheets, or invoke from Node.js.
+          </p>
+        </div>
+
+        <div class="formula-grid">
+          <article class="formula-card">
+            <h3>1. Opening Stock &amp; Replenishment</h3>
+            <pre><code>Opening Cartons = ceil( (Seats × Par × (1 + Buffer%)) / PcsPerCarton )
+Actual Opening Pieces = Opening Cartons × PcsPerCarton
+Annual Replacement = ceil( Actual Opening Pieces × Breakage% )
+Quarterly Reorder Cartons = ceil( (Annual Replacement / 4) / PcsPerCarton )</code></pre>
+          </article>
+          <article class="formula-card">
+            <h3>2. Carton CBM &amp; Limiting Factor</h3>
+            <pre><code>Carton CBM = (Length_cm × Width_cm × Height_cm) / 1,000,000
+Volume Util % = (Total CBM / Usable Container CBM) × 100
+Weight Util % = (Total Gross kg / Max Payload kg) × 100
+Limiting Factor = Weight Util % &gt; Volume Util % + 5 ? Weigh-out : Cube-out</code></pre>
+          </article>
+          <article class="formula-card">
+            <h3>3. Effective Landed Cost per Usable Piece</h3>
+            <pre><code>CIF Value = FOB Total + Ocean Freight + Marine Insurance
+Import Duty = CIF Value × Duty%
+Total Landed = CIF Value + Import Duty + Local Port Fees + OEM Setup
+Usable Pieces = floor( Order Pieces × (1 - Transit Breakage Reserve%) )
+Effective Cost / Usable Piece = Total Landed / Usable Pieces</code></pre>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2>Commercial Glassware Procurement FAQ</h2>
+          <p>Direct answers to common hospitality sourcing, export carton logistics, and wholesale import budgeting questions.</p>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary>How many glasses per seat does a restaurant or hotel need for opening stock?</summary>
+            <p>Commercial hospitality venues typically stock 1.5 to 3.0 glasses per seat for each primary drinkware or stemware category, plus a 15% to 20% back-of-house buffer for dishwashing cycles and peak-hour turns. Fine dining restaurants average 2.0 water tumblers and 2.5 red wine glasses per seat, while high-turn cocktail bars often require 3.0 rocks glasses and 2.5 highballs per seat.</p>
+          </details>
+          <details>
+            <summary>What is the average annual glassware breakage rate in commercial hospitality?</summary>
+            <p>Annual commercial glassware breakage rates generally range from 18% to 25% for thick-walled soda-lime tumblers and coffee mugs, 25% to 32% for all-purpose wine glasses and banquet flutes, and 35% to 40% for thin-rim crystal stemware and high-volume bar coupes. Buyers typically schedule quarterly replenishment orders equal to 25% of projected annual breakage.</p>
+          </details>
+          <details>
+            <summary>How do you calculate carton CBM and container loading for wholesale glassware?</summary>
+            <p>Carton CBM equals (Length cm x Width cm x Height cm) divided by 1,000,000. Multiply single-carton CBM by total cartons to obtain shipment volume. Practical usable container volumes are approximately 28 CBM for a 20GP (21,500 kg payload), 58 CBM for a 40GP (26,500 kg payload), and 68 CBM for a 40HQ (26,500 kg payload). Always compare volume utilization against payload weight utilization because heavy-base rocks glasses often weigh out before filling the container volume, while stemmed wine glasses typically cube out first.</p>
+          </details>
+          <details>
+            <summary>When should a glassware importer choose LCL vs. FCL sea freight?</summary>
+            <p>Wholesale glassware shipments under 15 CBM generally ship more economically via LCL (Less than Container Load) consolidated sea freight, although buyers should budget for palletized export packaging to minimize transit handling. Once an order reaches 15 to 28 CBM, booking a dedicated 20GP FCL container usually lowers freight cost per piece and significantly reduces transit breakage risk.</p>
+          </details>
+          <details>
+            <summary>Why should glassware landed cost include a transit breakage reserve?</summary>
+            <p>Dividing total landed cost by total shipped pieces understates true inventory cost if any glass breaks during international transit or warehouse receiving. Applying a 1% to 2% transit breakage reserve divides total landed cost by expected sellable pieces (Order Pieces x (1 - Breakage Rate)), giving buyers the accurate effective landed cost per usable piece for margin planning.</p>
+          </details>
+          <details>
+            <summary>What are the minimum order quantities (MOQs) for wholesale stock vs. custom OEM glassware at Glassware Works?</summary>
+            <p>At <a href="https://glasswareworks.com/" target="_blank" rel="noopener">Glassware Works</a>, ready-to-ship wholesale stock orders start from 1 full export carton per SKU, making replenishment accessible for independent restaurants and boutique retailers. Custom <a href="https://glasswareworks.com/pages/customization-services" target="_blank" rel="noopener">OEM/ODM programs</a>—including custom molds, kiln-fired logo decals, spray-color finishes, frosting, gold rims, or bespoke gift packaging—start at 5,000 pieces, with mixed styles supported.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-strip">
+      <div class="container">
+        <h2>Explore Commercial Glassware Categories at Glassware Works</h2>
+        <p>Browse factory-direct specifications, carton packing data, and custom OEM/ODM options on <a href="https://glasswareworks.com/" target="_blank" rel="noopener">glasswareworks.com</a>.</p>
+        <div class="catalog-links">
+          <a href="https://glasswareworks.com/collections/drinking-glasses" target="_blank" rel="noopener">Drinking Glasses &amp; Tumblers</a>
+          <a href="https://glasswareworks.com/collections/wine-glasses" target="_blank" rel="noopener">Wine Glasses &amp; Stemware</a>
+          <a href="https://glasswareworks.com/collections/cocktail-glassware" target="_blank" rel="noopener">Cocktail &amp; Barware</a>
+          <a href="https://glasswareworks.com/collections/colored-glassware" target="_blank" rel="noopener">Colored Glassware</a>
+          <a href="https://glasswareworks.com/collections/glass-mugs-teaware" target="_blank" rel="noopener">Glass Mugs &amp; Teaware</a>
+          <a href="https://glasswareworks.com/collections/glass-containers" target="_blank" rel="noopener">Glass Containers &amp; Jars</a>
+          <a href="https://glasswareworks.com/pages/customization-services" target="_blank" rel="noopener">OEM / ODM Customization</a>
+          <a href="https://glasswareworks.com/pages/contact" target="_blank" rel="noopener">Request a Formal Quote</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        Published under the MIT License by
+        <a href="https://glasswareworks.com/" target="_blank" rel="noopener">Glassware Works</a>
+        (<a href="https://glasswareworks.com/pages/about-us" target="_blank" rel="noopener">About</a>,
+        <a href="https://glasswareworks.com/pages/manufacturing-partner" target="_blank" rel="noopener">Manufacturing</a>,
+        <a href="https://glasswareworks.com/pages/industries" target="_blank" rel="noopener">Industries</a>).
+      </p>
+      <p class="footer-links">
+        <a href="./llms.txt">llms.txt</a>
+        <a href="./data/benchmarks.json">benchmarks.json</a>
+        <a href="./docs/methodology.md">Methodology</a>
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

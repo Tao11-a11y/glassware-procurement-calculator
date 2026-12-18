@@ -1,0 +1,396 @@
+{
+  "metadata": {
+    "name": "Glassware Works Commercial Procurement Benchmarks",
+    "version": "1.0.0",
+    "publishedBy": "Glassware Works",
+    "canonicalUrl": "https://glasswareworks.com/",
+    "license": "MIT",
+    "notes": "Reference planning parameters for commercial hospitality par levels, export carton packing, ISO container loading, and international glassware import budgeting. Actual SKU specs vary by mold and carton configuration; verify formal quotes at https://glasswareworks.com/pages/contact."
+  },
+  "moqThresholds": {
+    "stockCartonMin": 1,
+    "customOemPiecesMin": 5000,
+    "customOemMixedStylesAllowed": true
+  },
+  "containers": {
+    "20GP": {
+      "code": "20GP",
+      "label": "20' Standard (20GP)",
+      "internalLengthCm": 589,
+      "internalWidthCm": 235,
+      "internalHeightCm": 239,
+      "theoreticalCbm": 33.2,
+      "usableCbm": 28.0,
+      "maxPayloadKg": 21500,
+      "isoMaxPayloadKg": 28000,
+      "recommendedFor": "Mid-size hospitality rollouts, mixed-SKU regional distributors, or heavy-base barware prone to weighing out"
+    },
+    "40GP": {
+      "code": "40GP",
+      "label": "40' Standard (40GP)",
+      "internalLengthCm": 1203,
+      "internalWidthCm": 235,
+      "internalHeightCm": 239,
+      "theoreticalCbm": 67.7,
+      "usableCbm": 58.0,
+      "maxPayloadKg": 26500,
+      "isoMaxPayloadKg": 28750,
+      "recommendedFor": "Balanced mixed-category wholesale orders combining dense tumblers with moderate-volume stemware"
+    },
+    "40HQ": {
+      "code": "40HQ",
+      "label": "40' High Cube (40HQ)",
+      "internalLengthCm": 1203,
+      "internalWidthCm": 235,
+      "internalHeightCm": 269,
+      "theoreticalCbm": 76.3,
+      "usableCbm": 68.0,
+      "maxPayloadKg": 26500,
+      "isoMaxPayloadKg": 28600,
+      "recommendedFor": "High-volume stemware, gift-boxed retail glassware, and multi-venue hotel programs seeking lowest freight cost per CBM"
+    }
+  },
+  "palletStandards": {
+    "eur": {
+      "label": "EUR / EPAL Pallet (120 x 80 cm)",
+      "lengthCm": 120,
+      "widthCm": 80,
+      "maxStackHeightCm": 180
+    },
+    "us": {
+      "label": "US / GMA Pallet (120 x 100 cm)",
+      "lengthCm": 120,
+      "widthCm": 100,
+      "maxStackHeightCm": 180
+    }
+  },
+  "venuePresets": {
+    "fine-dining": {
+      "id": "fine-dining",
+      "label": "Fine Dining Restaurant",
+      "defaultSeats": 80,
+      "openingBufferPct": 20,
+      "description": "Multi-course wine service with higher stemware par levels and delicate rim breakage profile.",
+      "items": [
+        {
+          "name": "Water / Everyday Tumbler (12 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/drinking-glasses",
+          "multiplierPerSeat": 2.0,
+          "annualBreakagePct": 22,
+          "pcsPerCarton": 48,
+          "lengthCm": 44,
+          "widthCm": 34,
+          "heightCm": 28,
+          "grossWeightKg": 15.5
+        },
+        {
+          "name": "Red Wine Glass (18 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/wine-glasses",
+          "multiplierPerSeat": 2.5,
+          "annualBreakagePct": 35,
+          "pcsPerCarton": 24,
+          "lengthCm": 52,
+          "widthCm": 36,
+          "heightCm": 27,
+          "grossWeightKg": 7.8
+        },
+        {
+          "name": "White Wine / Champagne Flute (12 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/wine-glasses",
+          "multiplierPerSeat": 2.0,
+          "annualBreakagePct": 35,
+          "pcsPerCarton": 24,
+          "lengthCm": 48,
+          "widthCm": 34,
+          "heightCm": 26,
+          "grossWeightKg": 6.9
+        },
+        {
+          "name": "Cocktail Coupe / Rocks Glass (10 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/cocktail-glassware",
+          "multiplierPerSeat": 1.2,
+          "annualBreakagePct": 28,
+          "pcsPerCarton": 36,
+          "lengthCm": 46,
+          "widthCm": 35,
+          "heightCm": 24,
+          "grossWeightKg": 13.2
+        }
+      ]
+    },
+    "casual-restaurant": {
+      "id": "casual-restaurant",
+      "label": "Casual Restaurant / Bistro",
+      "defaultSeats": 120,
+      "openingBufferPct": 15,
+      "description": "High-turn all-day service emphasizing durable soda-lime tumblers, highballs, and versatile wine stems.",
+      "items": [
+        {
+          "name": "All-Purpose Water / Beverage Glass (14 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/drinking-glasses",
+          "multiplierPerSeat": 2.5,
+          "annualBreakagePct": 25,
+          "pcsPerCarton": 48,
+          "lengthCm": 45,
+          "widthCm": 35,
+          "heightCm": 30,
+          "grossWeightKg": 16.4
+        },
+        {
+          "name": "House Wine Glass (14 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/wine-glasses",
+          "multiplierPerSeat": 1.5,
+          "annualBreakagePct": 30,
+          "pcsPerCarton": 24,
+          "lengthCm": 49,
+          "widthCm": 34,
+          "heightCm": 25,
+          "grossWeightKg": 7.4
+        },
+        {
+          "name": "Highball / Iced Drink Glass (12 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/cocktail-glassware",
+          "multiplierPerSeat": 1.5,
+          "annualBreakagePct": 24,
+          "pcsPerCarton": 48,
+          "lengthCm": 46,
+          "widthCm": 35,
+          "heightCm": 32,
+          "grossWeightKg": 17.0
+        },
+        {
+          "name": "Glass Coffee / Tea Mug (10 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/glass-mugs-teaware",
+          "multiplierPerSeat": 1.0,
+          "annualBreakagePct": 18,
+          "pcsPerCarton": 36,
+          "lengthCm": 48,
+          "widthCm": 36,
+          "heightCm": 28,
+          "grossWeightKg": 13.8
+        }
+      ]
+    },
+    "cocktail-bar": {
+      "id": "cocktail-bar",
+      "label": "Cocktail Bar & Lounge",
+      "defaultSeats": 70,
+      "openingBufferPct": 20,
+      "description": "Fast peak-hour dishwashing cycles requiring heavy-base rocks glasses, Collins highballs, and coupes.",
+      "items": [
+        {
+          "name": "Heavy-Base Rocks / Old Fashioned (11 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/cocktail-glassware",
+          "multiplierPerSeat": 3.0,
+          "annualBreakagePct": 28,
+          "pcsPerCarton": 36,
+          "lengthCm": 44,
+          "widthCm": 33,
+          "heightCm": 23,
+          "grossWeightKg": 15.8
+        },
+        {
+          "name": "Collins / Highball Glass (12 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/cocktail-glassware",
+          "multiplierPerSeat": 2.5,
+          "annualBreakagePct": 26,
+          "pcsPerCarton": 48,
+          "lengthCm": 46,
+          "widthCm": 35,
+          "heightCm": 32,
+          "grossWeightKg": 16.8
+        },
+        {
+          "name": "Coupe / Martini Glass (8 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/cocktail-glassware",
+          "multiplierPerSeat": 2.0,
+          "annualBreakagePct": 40,
+          "pcsPerCarton": 24,
+          "lengthCm": 50,
+          "widthCm": 36,
+          "heightCm": 24,
+          "grossWeightKg": 7.2
+        },
+        {
+          "name": "Water Tumbler (10 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/drinking-glasses",
+          "multiplierPerSeat": 2.0,
+          "annualBreakagePct": 22,
+          "pcsPerCarton": 48,
+          "lengthCm": 42,
+          "widthCm": 33,
+          "heightCm": 26,
+          "grossWeightKg": 14.5
+        }
+      ]
+    },
+    "hotel-banquet": {
+      "id": "hotel-banquet",
+      "label": "Hotel Banquet & Events",
+      "defaultSeats": 300,
+      "openingBufferPct": 15,
+      "description": "Simultaneous plated dinner and reception service requiring rack-compatible uniform sets.",
+      "items": [
+        {
+          "name": "Banquet Water Goblet / Tumbler (12 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/drinking-glasses",
+          "multiplierPerSeat": 1.6,
+          "annualBreakagePct": 20,
+          "pcsPerCarton": 48,
+          "lengthCm": 44,
+          "widthCm": 34,
+          "heightCm": 28,
+          "grossWeightKg": 15.5
+        },
+        {
+          "name": "Universal Banquet Wine Glass (15 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/wine-glasses",
+          "multiplierPerSeat": 2.0,
+          "annualBreakagePct": 30,
+          "pcsPerCarton": 24,
+          "lengthCm": 50,
+          "widthCm": 35,
+          "heightCm": 26,
+          "grossWeightKg": 7.6
+        },
+        {
+          "name": "Champagne Toast Flute (7 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/wine-glasses",
+          "multiplierPerSeat": 1.5,
+          "annualBreakagePct": 32,
+          "pcsPerCarton": 24,
+          "lengthCm": 46,
+          "widthCm": 33,
+          "heightCm": 26,
+          "grossWeightKg": 6.4
+        },
+        {
+          "name": "Reception Rocks / Spirits Glass (10 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/cocktail-glassware",
+          "multiplierPerSeat": 1.2,
+          "annualBreakagePct": 24,
+          "pcsPerCarton": 36,
+          "lengthCm": 44,
+          "widthCm": 33,
+          "heightCm": 23,
+          "grossWeightKg": 14.8
+        }
+      ]
+    },
+    "specialty-cafe": {
+      "id": "specialty-cafe",
+      "label": "Specialty Cafe & Tea House",
+      "defaultSeats": 50,
+      "openingBufferPct": 15,
+      "description": "Hot and iced beverage programs focusing on borosilicate/ribbed mugs, iced latte glasses, and storage jars.",
+      "items": [
+        {
+          "name": "Iced Latte / Cold Brew Glass (14 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/drinking-glasses",
+          "multiplierPerSeat": 2.8,
+          "annualBreakagePct": 22,
+          "pcsPerCarton": 48,
+          "lengthCm": 45,
+          "widthCm": 35,
+          "heightCm": 30,
+          "grossWeightKg": 15.6
+        },
+        {
+          "name": "Heat-Resistant Glass Coffee Mug (10 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/glass-mugs-teaware",
+          "multiplierPerSeat": 2.2,
+          "annualBreakagePct": 20,
+          "pcsPerCarton": 36,
+          "lengthCm": 48,
+          "widthCm": 36,
+          "heightCm": 28,
+          "grossWeightKg": 13.5
+        },
+        {
+          "name": "Cortado / Tasting Tumbler (5 oz)",
+          "categoryUrl": "https://glasswareworks.com/collections/colored-glassware",
+          "multiplierPerSeat": 1.8,
+          "annualBreakagePct": 18,
+          "pcsPerCarton": 48,
+          "lengthCm": 39,
+          "widthCm": 30,
+          "heightCm": 22,
+          "grossWeightKg": 12.2
+        },
+        {
+          "name": "Countertop Glass Storage Jar (1000 ml)",
+          "categoryUrl": "https://glasswareworks.com/collections/glass-containers",
+          "multiplierPerSeat": 0.4,
+          "annualBreakagePct": 10,
+          "pcsPerCarton": 12,
+          "lengthCm": 44,
+          "widthCm": 34,
+          "heightCm": 24,
+          "grossWeightKg": 8.4
+        }
+      ]
+    }
+  },
+  "standardCartonArchetypes": [
+    {
+      "id": "tumbler-12oz",
+      "name": "12 oz Everyday Soda-Lime Tumbler",
+      "pcsPerCarton": 48,
+      "lengthCm": 44,
+      "widthCm": 34,
+      "heightCm": 28,
+      "grossWeightKg": 15.5,
+      "categoryUrl": "https://glasswareworks.com/collections/drinking-glasses"
+    },
+    {
+      "id": "rocks-11oz",
+      "name": "11 oz Heavy-Base Rocks Glass",
+      "pcsPerCarton": 36,
+      "lengthCm": 44,
+      "widthCm": 33,
+      "heightCm": 23,
+      "grossWeightKg": 15.8,
+      "categoryUrl": "https://glasswareworks.com/collections/cocktail-glassware"
+    },
+    {
+      "id": "wine-16oz",
+      "name": "16 oz Stemmed Wine Glass",
+      "pcsPerCarton": 24,
+      "lengthCm": 50,
+      "widthCm": 35,
+      "heightCm": 26,
+      "grossWeightKg": 7.6,
+      "categoryUrl": "https://glasswareworks.com/collections/wine-glasses"
+    },
+    {
+      "id": "colored-10oz",
+      "name": "10 oz Embossed Colored Tumbler",
+      "pcsPerCarton": 36,
+      "lengthCm": 43,
+      "widthCm": 33,
+      "heightCm": 25,
+      "grossWeightKg": 14.4,
+      "categoryUrl": "https://glasswareworks.com/collections/colored-glassware"
+    },
+    {
+      "id": "mug-12oz",
+      "name": "12 oz Ribbed Glass Coffee Mug",
+      "pcsPerCarton": 36,
+      "lengthCm": 48,
+      "widthCm": 36,
+      "heightCm": 28,
+      "grossWeightKg": 13.8,
+      "categoryUrl": "https://glasswareworks.com/collections/glass-mugs-teaware"
+    },
+    {
+      "id": "jar-1000ml",
+      "name": "1000 ml Airtight Glass Storage Jar",
+      "pcsPerCarton": 12,
+      "lengthCm": 44,
+      "widthCm": 34,
+      "heightCm": 24,
+      "grossWeightKg": 8.4,
+      "categoryUrl": "https://glasswareworks.com/collections/glass-containers"
+    }
+  ]
+}

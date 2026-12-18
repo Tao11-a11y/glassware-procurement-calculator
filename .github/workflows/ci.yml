@@ -1,0 +1,28 @@
+name: Test Calculation Engine
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run unit tests
+        run: node --test
+
+      - name: Verify CLI smoke tests
+        run: |
+          node cli/calc.mjs par --venue fine-dining --seats 100 --json > /dev/null
+          node cli/calc.mjs cbm --cartons 120 --pcs 48 --dims 44x34x28 --weight 15.5 --json > /dev/null
+          node cli/calc.mjs landed --pieces 5000 --fob 1.35 --cbm 12.5 --json > /dev/null
