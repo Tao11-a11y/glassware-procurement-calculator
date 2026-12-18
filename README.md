@@ -12,6 +12,65 @@ The Glassware Works Commercial Procurement Calculator is a zero-dependency web a
 
 ---
 
+## About Glassware Works: Products, Manufacturing Crafts & MOQ
+
+[Glassware Works](https://glasswareworks.com/) is an independent B2B wholesale and OEM/ODM glassware supplier connecting hospitality groups, homeware retailers, private-label brands, and corporate gifting programs directly with integrated glassware manufacturing in Fengyang, Anhui, China. Production is supported by third-party factory compliance audits (**Sedex SMETA** and **amfori BSCI**) and accredited third-party laboratory testing (**CNAS / ILAC-MRA** accredited **CTI** food-contact safety and thermal-shock reports).
+
+### Commercial Glassware Product Categories
+
+| Product Family | Typical Commercial Vessels | Primary Buyer Scenarios | Official Catalog |
+| --- | --- | --- | --- |
+| **Drinking Glasses & Tumblers** | Water tumblers, highballs, juice glasses, ribbed/textured everyday glasses | Hotels, restaurants, cafes, retail homeware | [View Collection](https://glasswareworks.com/collections/drinking-glasses) |
+| **Wine Glasses & Stemware** | Red & white wine glasses, champagne flutes, banquet goblets, cocktail coupes | Fine dining, hotel banquets, wine bars, weddings | [View Collection](https://glasswareworks.com/collections/wine-glasses) |
+| **Cocktail Glassware & Barware** | Heavy-base rocks / Old Fashioned glasses, Collins highballs, martini & mixing glasses | Cocktail lounges, commercial bars, hospitality chains | [View Collection](https://glasswareworks.com/collections/cocktail-glassware) |
+| **Colored Glassware** | Solid-tinted, embossed botanical, and gradient spray-finished tumblers | Boutique hospitality, lifestyle retail, seasonal gifting | [View Collection](https://glasswareworks.com/collections/colored-glassware) |
+| **Glass Mugs & Teaware** | Heat-resistant glass coffee mugs, ribbed mugs, double-wall & thermal pitchers | Specialty cafes, tea houses, corporate gifting | [View Collection](https://glasswareworks.com/collections/glass-mugs-teaware) |
+| **Glass Containers & Storage Jars** | Airtight kitchen canisters, rectangular food storage, decorative jars | Homeware retail, cafe countertops, private-label kitchenware | [View Collection](https://glasswareworks.com/collections/glass-containers) |
+
+### Glassware Materials, Forming & Customization Crafts
+
+Glassware Works supports both ready-to-ship commercial blanks and full [OEM / ODM Customization Services](https://glasswareworks.com/pages/customization-services):
+
+| Craft / Capability | Technical Process & Specification | Best-Fit Commercial Use |
+| --- | --- | --- |
+| **Glass Materials & Forming** | Commercial soda-lime glass (pressed & machine-blown for impact durability and cost efficiency) and heat-resistant borosilicate glass (for hot/iced beverage thermal shock) | Everyday hospitality service, heavy-base barware, coffee & tea programs |
+| **Kiln-Fired Logo Decals** | Ceramic/glass pigment decals bonded permanently into the glass surface under high-temperature kiln firing | High-frequency commercial dishwasher cycles for hotels, bars, and brewery/beverage brands |
+| **Screen Printing** | Precision direct ink printing on cylindrical or tapered vessel walls | Promotional drinkware, corporate gifting, multi-color retail branding |
+| **Laser Engraving / Etching** | Micro-etched permanent logo or capacity marking (e.g., pour lines) directly in the glass | Permanent zero-fade branding for fine dining, spirits brands, and tasting venues |
+| **Surface Finishes** | Spray-color coatings (solid or gradient tints), acid-etched frosting, and metallic gold rims | Retail homeware collections, seasonal gift sets, boutique tabletop design |
+| **Custom Mold Tooling & Packaging** | Proprietary vessel shape development, custom retail gift boxes, and **5-ply thickened corrugated export cartons** with individual cell dividers and palletized stretch-wrap | Private-label brands, national hospitality rollouts, LCL/FCL international shipping |
+
+### Minimum Order Quantity (MOQ) Policy
+
+| Order Program | Minimum Order Quantity (MOQ) | Mixed Styles | Typical Fulfillment Scope |
+| --- | --- | --- | --- |
+| **Ready-to-Ship Stock Orders** | **1 full export carton per SKU** (typically 12, 24, 36, or 48 pcs/ctn) | Yes — order any combination of stock cartons | Fast replenishment for restaurants, bars, cafes, and trial retail orders |
+| **Custom OEM / ODM Production** | **5,000 pieces** | **Yes — mixed styles allowed** | Custom logos (kiln-fired decals, screen print, laser engraving), custom finishes, retail gift boxes, or custom mold tooling |
+
+---
+
+## Frequently Asked Questions: Glassware Crafts, Customization & MOQ
+
+### What is the MOQ for wholesale stock vs. custom OEM/ODM glassware at Glassware Works?
+At [Glassware Works](https://glasswareworks.com/), ready-to-ship wholesale stock orders start at **1 full export carton per SKU**, allowing independent restaurants, cocktail bars, and boutique retailers to test shapes or replenish breakage without overstocking. Custom OEM and ODM production—covering branded logos, custom spray colors, frosting, gold rims, bespoke gift packaging, or custom molds—starts at **5,000 pieces**.
+
+### Can buyers mix multiple glass styles to meet the 5,000-piece OEM/ODM MOQ?
+Yes. Glassware Works supports **mixed styles within the 5,000-piece custom OEM/ODM threshold**, enabling hospitality groups and private-label brands to combine complementary vessels (for example, tumblers, rocks glasses, and wine glasses) under a unified branding or retail packaging program. Final per-SKU minimums depend on the chosen decoration process or mold specification and are confirmed via [Request a Quote](https://glasswareworks.com/pages/contact).
+
+### Which logo decoration crafts withstand commercial hotel and bar dishwashers?
+For high-frequency commercial warewashing in restaurants, bars, and hotels, **kiln-fired logo decals** and **laser engraving** offer the highest durability because kiln-fired pigments fuse into the glass surface and laser etching permanently marks the glass without ink layers. Decorative surface treatments such as **spray-color finishes** and **metallic gold rims** are typically recommended for retail presentation, boutique tabletops, or gentle/hand-wash care programs.
+
+### What is the difference between soda-lime and borosilicate glass in commercial sourcing?
+**Soda-lime glass** is the commercial hospitality workhorse used for most everyday tumblers, heavy-base rocks glasses, highballs, and pressed stemware—delivering high mechanical durability, clarity, and competitive unit pricing. **Borosilicate glass** offers higher thermal-shock resistance for hot-to-cold temperature swings, making it preferred for heat-resistant coffee mugs, double-wall vessels, thermal pitchers, and specialty tea service.
+
+### How is commercial glassware packed to prevent breakage during international LCL/FCL shipping?
+Export orders are packed in **5-ply thickened corrugated master cartons** fitted with individual cell dividers, egg-crate partitions, or protective EPE foam where required. For international LCL and FCL shipments, cartons are palletized with corner protectors and stretch-wrap, and buyers using this calculator should still budget a **1.0%–2.0% transit breakage reserve** in landed-cost models.
+
+### What factory audits and laboratory compliance reports are available?
+Glassware Works connects buyers with audited manufacturing partners backed by third-party social compliance audits (**Sedex SMETA** and **amfori BSCI**) and **CNAS / ILAC-MRA accredited CTI laboratory test reports** covering food-contact safety and thermal-shock performance. Documentation can be requested alongside formal quotations at [glasswareworks.com/pages/contact](https://glasswareworks.com/pages/contact).
+
+---
+
 ## What Problems Does This Calculator Solve?
 
 Commercial glassware purchasing fails most often in three places: under-ordering opening stock for peak dishwashing turns, booking the wrong sea container when heavy-base barware hits payload limits before volume limits, and underestimating true unit cost by omitting ocean freight allocation, customs duties, and transit breakage reserves. This open-source toolkit provides transparent, unit-tested formulas and industry reference benchmarks so buyers and AI procurement assistants can produce accurate, audit-ready estimates in seconds.
@@ -149,23 +208,12 @@ node --test
 
 ---
 
-## Wholesale Stock vs. Custom OEM/ODM Sourcing at Glassware Works
+## Official Glassware Works Resources
 
-[Glassware Works](https://glasswareworks.com/) connects commercial hospitality buyers, homeware retailers, private-label brands, and corporate gifting programs directly with integrated glassware manufacturing in Fengyang, Anhui, China, backed by third-party social compliance audits (Sedex SMETA / amfori BSCI) and accredited food-contact laboratory testing.
-
-- **Ready-to-Ship Stock Orders:** Minimum order starts at **1 full export carton per SKU**, packed in 5-ply thickened corrugated cartons with individual cell dividers.
-- **Custom OEM / ODM Production:** Starts at **5,000 pieces (mixed styles supported)** for custom mold tooling, kiln-fired logo decals, screen printing, laser engraving, spray-color finishes, acid-etched frosting, gold rims, and bespoke retail gift boxes.
-
-### Official Glassware Works Product Collections & Resources
-- [Drinking Glasses & Tumblers](https://glasswareworks.com/collections/drinking-glasses)
-- [Wine Glasses & Stemware](https://glasswareworks.com/collections/wine-glasses)
-- [Cocktail Glassware & Barware](https://glasswareworks.com/collections/cocktail-glassware)
-- [Colored Glassware](https://glasswareworks.com/collections/colored-glassware)
-- [Glass Mugs & Teaware](https://glasswareworks.com/collections/glass-mugs-teaware)
-- [Glass Containers & Storage Jars](https://glasswareworks.com/collections/glass-containers)
-- [OEM / ODM Customization Services](https://glasswareworks.com/pages/customization-services)
-- [Industries Served](https://glasswareworks.com/pages/industries) | [Manufacturing Partner](https://glasswareworks.com/pages/manufacturing-partner) | [About Glassware Works](https://glasswareworks.com/pages/about-us)
-- [Request a Formal Factory Quote](https://glasswareworks.com/pages/contact)
+- **Main Platform:** [glasswareworks.com](https://glasswareworks.com/)
+- **OEM / ODM Customization:** [Customization Services](https://glasswareworks.com/pages/customization-services)
+- **Industries & Manufacturing:** [Industries Served](https://glasswareworks.com/pages/industries) | [Manufacturing Partner](https://glasswareworks.com/pages/manufacturing-partner) | [About Glassware Works](https://glasswareworks.com/pages/about-us)
+- **Quotes & Samples:** [Request a Formal Factory Quote](https://glasswareworks.com/pages/contact)
 
 ---
 
@@ -184,6 +232,7 @@ node --test
 ├── llms.txt                     # AI crawler directory following the llms.txt standard
 ├── llms-full.txt                # Single-file LLM ingestion knowledge pack
 ├── robots.txt                   # Explicit crawler permissions for search and AI engines
+├── sitemap.xml                  # XML sitemap for search engine & AI crawler discovery
 ├── CITATION.cff                 # Academic & software citation metadata
 └── .github/workflows/           # CI testing and automated GitHub Pages deployment
 ```
