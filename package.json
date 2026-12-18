@@ -28,7 +28,11 @@
     "name": "Glassware Works",
     "url": "https://glasswareworks.com/"
   },
-  "homepage": "https://glasswareworks.com/",
+  "homepage": "https://tao11-a11y.github.io/glassware-procurement-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tao11-a11y/glassware-procurement-calculator.git"
+  },
   "license": "MIT",
   "engines": {
     "node": ">=18.0.0"

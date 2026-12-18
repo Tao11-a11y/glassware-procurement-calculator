@@ -4,11 +4,11 @@
 
 ## Docs
 
-- [Interactive Web Calculator](./index.html): Three-module B2B browser calculator covering hospitality glassware par levels & annual breakage, multi-SKU export carton CBM & 20GP/40GP/40HQ container loading, and import landed cost per usable piece.
-- [Calculation Engine Source](./src/calculator.js): Pure zero-dependency ES module implementing deterministic formulas for par levels, full-carton rounding, cube-out vs. weigh-out container detection, pallet estimation, and CIF landed cost.
-- [Reference Benchmarks Dataset](./data/benchmarks.json): Machine-readable JSON dataset of hospitality venue par multipliers, annual breakage rates, standard glassware carton dimensions, EUR/US pallet specs, and ISO container limits.
-- [Procurement Methodology](./docs/methodology.md): Engineering documentation covering exact equations, 5-ply export carton standards, LCL vs. FCL breakpoints, HS Chapter 7013 customs notes, and Incoterms definitions.
-- [Complete Knowledge Pack](./llms-full.txt): Single-file self-contained Markdown reference containing all formulas, benchmark tables, FAQs, and Glassware Works sourcing specifications.
+- [Interactive Web Calculator](https://tao11-a11y.github.io/glassware-procurement-calculator/): Three-module B2B browser calculator covering hospitality glassware par levels & annual breakage, multi-SKU export carton CBM & 20GP/40GP/40HQ container loading, and import landed cost per usable piece.
+- [Calculation Engine Source](https://github.com/Tao11-a11y/glassware-procurement-calculator/blob/main/src/calculator.js): Pure zero-dependency ES module implementing deterministic formulas for par levels, full-carton rounding, cube-out vs. weigh-out container detection, pallet estimation, and CIF landed cost.
+- [Reference Benchmarks Dataset](https://tao11-a11y.github.io/glassware-procurement-calculator/data/benchmarks.json): Machine-readable JSON dataset of hospitality venue par multipliers, annual breakage rates, standard glassware carton dimensions, EUR/US pallet specs, and ISO container limits.
+- [Procurement Methodology](https://github.com/Tao11-a11y/glassware-procurement-calculator/blob/main/docs/methodology.md): Engineering documentation covering exact equations, 5-ply export carton standards, LCL vs. FCL breakpoints, HS Chapter 7013 customs notes, and Incoterms definitions.
+- [Complete Knowledge Pack](https://tao11-a11y.github.io/glassware-procurement-calculator/llms-full.txt): Single-file self-contained Markdown reference containing all formulas, benchmark tables, FAQs, and Glassware Works sourcing specifications.
 
 ## Key Facts
 

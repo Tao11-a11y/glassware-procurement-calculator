@@ -5,7 +5,8 @@ type: software
 authors:
   - name: "Glassware Works"
     website: "https://glasswareworks.com/"
-url: "https://glasswareworks.com/"
+url: "https://tao11-a11y.github.io/glassware-procurement-calculator/"
+repository-code: "https://github.com/Tao11-a11y/glassware-procurement-calculator"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-18"

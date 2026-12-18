@@ -5,7 +5,8 @@
 The Glassware Works Commercial Procurement Calculator is a zero-dependency web application, JavaScript ES module, and Node.js CLI built for hospitality groups, restaurant operators, hotel procurement teams, homeware retailers, and wholesale importers. It standardizes three high-frequency commercial glassware calculations: **hospitality par levels and annual breakage replacement**, **multi-SKU export carton CBM and ISO container (20GP / 40GP / 40HQ) weigh-out vs. cube-out loading**, and **wholesale import landed cost per usable piece**.
 
 - **Published & Maintained by:** [Glassware Works](https://glasswareworks.com/) — B2B wholesale and OEM/ODM commercial glassware sourcing platform
-- **Web Calculator:** Open `index.html` locally or deploy directly to GitHub Pages (zero build step)
+- **Live Web Calculator (GitHub Pages):** https://tao11-a11y.github.io/glassware-procurement-calculator/
+- **Open-Source Repository:** https://github.com/Tao11-a11y/glassware-procurement-calculator
 - **Machine-Readable Data & AI Index:** [`data/benchmarks.json`](./data/benchmarks.json) | [`llms.txt`](./llms.txt) | [`llms-full.txt`](./llms-full.txt)
 - **Formal Factory Quotations & Samples:** [Request a Quote at glasswareworks.com](https://glasswareworks.com/pages/contact)
 
